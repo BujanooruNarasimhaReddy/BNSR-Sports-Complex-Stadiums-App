@@ -1,0 +1,192 @@
+[
+  {
+    "id": "BK-571891",
+    "pnr": "BNSR-CRIC-571891",
+    "userId": "usr-demo-001",
+    "userName": "Rahul Sharma",
+    "userEmail": "demo@bnsr.com",
+    "userPhone": "9876543210",
+    "matchId": "match-101",
+    "matchTitle": "Royal Challengers Bengaluru vs Chennai Super Kings",
+    "tournament": "Indian Premier T20 League 2026",
+    "stadiumName": "BNSR Grand Arena",
+    "city": "Bengaluru",
+    "matchDate": "2026-11-28",
+    "matchTime": "07:30 PM IST",
+    "gatesOpen": "04:30 PM IST",
+    "standId": "stand-east-women-family",
+    "standName": "East Stand (Female & Family Safe Zone)",
+    "gate": "Gate 3 (Priority Family Gate)",
+    "seats": [
+      {
+        "seatId": "stand-east-women-family-B-1",
+        "row": "B",
+        "seatNumber": 1,
+        "price": 1400,
+        "category": "Female & Family Padded",
+        "passengerName": "Dr. Priya Sharma",
+        "passengerGender": "female",
+        "passengerAge": 26
+      },
+      {
+        "seatId": "stand-east-women-family-B-2",
+        "row": "B",
+        "seatNumber": 2,
+        "price": 1400,
+        "category": "Female & Family Padded",
+        "passengerName": "Ananya Sharma",
+        "passengerGender": "female",
+        "passengerAge": 24
+      }
+    ],
+    "addons": [
+      {
+        "id": "addon-popcorn-combo",
+        "name": "Jumbo Popcorn Combo",
+        "price": 380,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 2800,
+    "addonTotal": 380,
+    "gst": 572,
+    "convenienceFee": 100,
+    "discount": 0,
+    "totalAmount": 3852,
+    "paymentMethod": "UPI QR Scanner",
+    "paymentStatus": "CONFIRMED",
+    "transactionId": "TXN_1794908033531",
+    "status": "CANCELLED",
+    "ticketQrDataUrl": "data:image/png;base64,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",
+    "bookedAt": "2026-11-17T09:33:53.531Z",
+    "modifications": [
+      {
+        "modifiedAt": "2026-11-17T09:33:53.533Z",
+        "modificationType": "DETAILS_UPDATE",
+        "previous": {
+          "seats": [
+            {
+              "seatId": "stand-east-women-family-B-1",
+              "row": "B",
+              "seatNumber": 1,
+              "price": 1400,
+              "category": "Female & Family Padded",
+              "passengerName": "Priya Sharma",
+              "passengerGender": "female",
+              "passengerAge": 26
+            },
+            {
+              "seatId": "stand-east-women-family-B-2",
+              "row": "B",
+              "seatNumber": 2,
+              "price": 1400,
+              "category": "Female & Family Padded",
+              "passengerName": "Ananya Sharma",
+              "passengerGender": "female",
+              "passengerAge": 24
+            }
+          ],
+          "addons": [
+            {
+              "id": "addon-popcorn-combo",
+              "name": "Jumbo Popcorn Combo",
+              "price": 380,
+              "quantity": 1
+            }
+          ],
+          "totalAmount": 3852
+        },
+        "notes": "Ticket holder details & match-day preferences updated."
+      }
+    ],
+    "cancelledAt": "2026-11-17T09:33:53.534Z",
+    "cancellationReason": "Personal reschedule",
+    "refundDetails": {
+      "refundPercent": 90,
+      "refundAmount": 3467,
+      "cancellationFee": 385,
+      "policyNote": "Cancelled more than 24h prior (90% refund)",
+      "refundStatus": "PROCESSED",
+      "refundTxnId": "REF_BNSR_1794908033534",
+      "refundProcessedTo": "UPI QR Scanner"
+    }
+  },
+  {
+    "id": "BK-BNSR-849201",
+    "pnr": "BNSR-CRIC-849201",
+    "userId": "usr-demo-001",
+    "userName": "Rahul Sharma",
+    "userEmail": "demo@bnsr.com",
+    "userPhone": "9876543210",
+    "matchId": "match-101",
+    "matchTitle": "Royal Challengers Bengaluru vs Chennai Super Kings",
+    "tournament": "Indian Premier T20 League 2026",
+    "stadiumName": "BNSR Grand Arena",
+    "city": "Bengaluru",
+    "matchDate": "2026-11-28",
+    "matchTime": "07:30 PM IST",
+    "gatesOpen": "04:30 PM IST",
+    "standId": "stand-pavilion",
+    "standName": "BNSR Platinum Pavilion",
+    "gate": "Gate 1 (VVIP Entry)",
+    "seats": [
+      {
+        "seatId": "stand-pavilion-A-3",
+        "row": "A",
+        "seatNumber": 3,
+        "category": "VIP Recliner",
+        "price": 4500,
+        "passengerName": "Rahul Sharma",
+        "passengerGender": "male",
+        "passengerAge": 28
+      },
+      {
+        "seatId": "stand-pavilion-A-4",
+        "row": "A",
+        "seatNumber": 4,
+        "category": "VIP Recliner",
+        "price": 4500,
+        "passengerName": "Sneha Sharma",
+        "passengerGender": "female",
+        "passengerAge": 26
+      }
+    ],
+    "addons": [
+      {
+        "id": "addon-popcorn-combo",
+        "name": "BNSR Stadium Jumbo Caramel Popcorn + 2 Cold Drinks",
+        "price": 380,
+        "quantity": 1
+      },
+      {
+        "id": "addon-vip-car-parking",
+        "name": "VIP Covered 4-Wheeler Parking (Gate 3 Entry)",
+        "price": 250,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 9000,
+    "addonTotal": 630,
+    "gst": 866,
+    "convenienceFee": 150,
+    "discount": 0,
+    "totalAmount": 10646,
+    "paymentMethod": "UPI (Google Pay)",
+    "paymentStatus": "CONFIRMED",
+    "transactionId": "TXN_UPI_9832104819",
+    "status": "CANCELLED",
+    "bookedAt": "2026-11-15T18:30:00Z",
+    "canCancelUntil": "2026-11-27T19:30:00Z",
+    "cancelledAt": "2026-11-18T04:19:13.314Z",
+    "cancellationReason": "Change of personal schedule",
+    "refundDetails": {
+      "refundPercent": 90,
+      "refundAmount": 9581,
+      "cancellationFee": 1065,
+      "policyNote": "Cancelled more than 24h prior (90% refund)",
+      "refundStatus": "PROCESSED",
+      "refundTxnId": "REF_BNSR_1794975553314",
+      "refundProcessedTo": "UPI (Google Pay)"
+    }
+  }
+]

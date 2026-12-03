@@ -1,0 +1,24 @@
+[
+  {
+    "id": "usr-demo-001",
+    "fullName": "Rahul Sharma",
+    "email": "demo@bnsr.com",
+    "password": "$2a$10$iOLxK7bEgtcQYQoZDCuMjuOLR6xKCE6phvPec946.PgzN9rcUXXd.",
+    "phone": "9876543210",
+    "gender": "male",
+    "favTeam": "Royal Challengers Bengaluru",
+    "role": "user",
+    "createdAt": "2026-11-01T10:00:00Z"
+  },
+  {
+    "id": "usr-demo-002",
+    "fullName": "Priya Patel",
+    "email": "priya@bnsr.com",
+    "password": "$2a$10$X86xZl3a9Z65e/V7a6wZdeE5xQyv.dZlQ3fQe7C1kQO8Z17kZbR9i",
+    "phone": "9812345678",
+    "gender": "female",
+    "favTeam": "Chennai Super Kings",
+    "role": "user",
+    "createdAt": "2026-11-05T12:00:00Z"
+  }
+]

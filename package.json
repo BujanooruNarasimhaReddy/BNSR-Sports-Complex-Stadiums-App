@@ -1,0 +1,22 @@
+{
+  "name": "bnsr-sports-complex-stadiums-app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "BNSR Sports Complex Stadiums - Cricket Ticket Booking App with Interactive Seats, UPI QR Scanner & Node.js Backend",
+  "scripts": {
+    "start": "node start.js",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "keywords": [
+    "cricket-booking",
+    "stadium-tickets",
+    "bnsr-sports-complex",
+    "seat-selection",
+    "upi-qr-scanner",
+    "react-vite",
+    "nodejs-express"
+  ],
+  "author": "BNSR Sports Complex",
+  "license": "ISC"
+}

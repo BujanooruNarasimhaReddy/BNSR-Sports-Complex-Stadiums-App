@@ -1,0 +1,212 @@
+[
+  {
+    "id": "stadium-1",
+    "name": "BNSR Grand Arena",
+    "city": "Bengaluru, India",
+    "address": "Gate 1-8, BNSR Sports Complex, Outer Ring Road, Tech Corridor",
+    "capacity": 65000,
+    "established": "2021",
+    "floodlights": "World Class LED 360",
+    "pitchType": "Batting Friendly Red Soil",
+    "metroStation": "BNSR Complex Metro Station (Exit 2)",
+    "image": "/images/stadiums/stadium-night-arena.jpg",
+    "features": [
+      "Retractable Roof Over VIP Stand",
+      "Dedicated Women & Family Lounges",
+      "5000+ Multi-level Car Parking",
+      "Free High-speed Wi-Fi 6",
+      "High Definition 4K Giant Screens",
+      "Player Dugout Glass Gallery"
+    ]
+  },
+  {
+    "id": "stadium-2",
+    "name": "BNSR International Cricket Ground",
+    "city": "Hyderabad, India",
+    "address": "BNSR Sports Enclave, Jubilee Hills Extension",
+    "capacity": 48000,
+    "established": "2019",
+    "floodlights": "Olympic Standard Lumina",
+    "pitchType": "Sporting Pitch with Pace & Bounce",
+    "metroStation": "Jubilee Sports Terminal (Exit 4)",
+    "image": "/images/stadiums/stadium-pavilion-classic.jpg",
+    "features": [
+      "Historic Pavilion Architecture",
+      "Acoustic Dome Stadium Sound",
+      "Air-Conditioned Corporate Enclaves",
+      "Direct Metro Skywalk Entry",
+      "Gourmet Food Courts"
+    ]
+  },
+  {
+    "id": "stadium-3",
+    "name": "BNSR Premier Turf Ground",
+    "city": "Mumbai, India",
+    "address": "BNSR Waterfront Sports Bay, Marine Drive Outer",
+    "capacity": 38000,
+    "established": "2023",
+    "floodlights": "Smart Solar Floodlight Matrix",
+    "pitchType": "Spin Friendly Black Clay",
+    "metroStation": "Waterfront Sports Line Station",
+    "image": "/images/stadiums/stadium-waterfront.jpg",
+    "features": [
+      "Sea Breeze Facing North Stand",
+      "Ultra-Fast Drainage System",
+      "Special Female Safety Helpdesk",
+      "Solar Powered Green Arena"
+    ]
+  },
+  {
+    "id": "stadium-kadapa",
+    "name": "BNSR YSR International Stadium",
+    "city": "Kadapa, Andhra Pradesh",
+    "address": "RIMS Ring Road, Sports City Enclave, Kadapa - 516002",
+    "capacity": 35000,
+    "established": "2022",
+    "floodlights": "High-Lux LED Matrix 360",
+    "pitchType": "Fast Red Soil with True Sporting Carry",
+    "metroStation": "Kadapa Junction Express Shuttle & Sports Terminal",
+    "image": "/images/stadiums/stadium-hills-view.jpg",
+    "features": [
+      "Palakonda Hills Panoramic View",
+      "Dedicated Women & Family Safe Pavilion",
+      "3000+ Shaded Vehicle Parking",
+      "Automated RFID Turnstile Entry",
+      "State-of-the-Art Player Dugouts",
+      "Rayalaseema Traditional Gourmet Canteen"
+    ]
+  },
+  {
+    "id": "stadium-pulivendula",
+    "name": "BNSR Sports Complex Stadium",
+    "city": "Pulivendula, Andhra Pradesh",
+    "address": "JNTU Bypass Road, BNSR Mega Sports Zone, Pulivendula - 516390",
+    "capacity": 30000,
+    "established": "2023",
+    "floodlights": "Olympic Lumina Eco-LEDs",
+    "pitchType": "Hard Clay True Batting Paradise",
+    "metroStation": "Pulivendula Central Sports Bus Terminal (Gate 1)",
+    "image": "/images/stadiums/stadium-pavilion-classic.jpg",
+    "features": [
+      "Exclusive Female & Family Safe Zone",
+      "Air-Conditioned VIP Corporate Suites",
+      "World-Class Grass Drainage System",
+      "Integrated Sports Science & Fitness Gym",
+      "Dedicated High-Speed Turnstile Barcode Entry"
+    ]
+  },
+  {
+    "id": "stadium-vijayawada",
+    "name": "BNSR Amaravati International Stadium",
+    "city": "Vijayawada, Andhra Pradesh",
+    "address": "Amaravati Expressway, Mangalagiri Sports Corridor, Vijayawada - 520001",
+    "capacity": 52000,
+    "established": "2021",
+    "floodlights": "World-Class 4K Smart Floodlight Towers",
+    "pitchType": "Batting Paradise with Consistent Bounce",
+    "metroStation": "Vijayawada Metro Sports Line & Highway Skywalk",
+    "image": "/images/stadiums/stadium-night-arena.jpg",
+    "features": [
+      "52,000 Acoustic Roar Dome Seating",
+      "Direct Metro Skywalk Connection to Gate 2",
+      "Dedicated Women Safety Marshals & Restrooms",
+      "Triple-Tier Luxury Pavilion with Buffet",
+      "4K Ultra-Wide HD Replay Giant Screens"
+    ]
+  },
+  {
+    "id": "stadium-visakhapatnam",
+    "name": "BNSR ACA Waterfront International Stadium",
+    "city": "Visakhapatnam, Andhra Pradesh",
+    "address": "Beach Road, PM Palem Coastal Enclave, Visakhapatnam - 530041",
+    "capacity": 45000,
+    "established": "2020",
+    "floodlights": "Coastal Marine Anti-Corrosive Floodlight Array",
+    "pitchType": "High-Scoring Coastal Pitch with Evening Seam",
+    "metroStation": "Vizag BRTS & Beach Corridor Terminal (Gate 3)",
+    "image": "/images/stadiums/stadium-waterfront.jpg",
+    "features": [
+      "Breathtaking Bay of Bengal Ocean View",
+      "Super Sub-Air Drainage System (Play in 15 mins)",
+      "VIP Ocean Club Private Dining Balcony",
+      "Dedicated Women & Family Safe Enclaves",
+      "Seafood & Multi-Cuisine Food Courts"
+    ]
+  },
+  {
+    "id": "stadium-tirupati",
+    "name": "BNSR Balaji Cricket Stadium",
+    "city": "Tirupati, Andhra Pradesh",
+    "address": "Alipiri Bypass Road, S.V. University Sports Enclave, Tirupati - 517502",
+    "capacity": 38000,
+    "established": "2022",
+    "floodlights": "Golden Halo Smart Matrix LEDs",
+    "pitchType": "Sporting Pitch with True Bounce & Even Pace",
+    "metroStation": "Tirupati Airport Shuttle & Alipiri Express Hub",
+    "image": "/images/stadiums/stadium-hills-view.jpg",
+    "features": [
+      "Seven Sacred Hills Mountain Backdrop View",
+      "Dedicated Women & Senior Citizen Safe Zone",
+      "Pure Vegetarian Gourmet Food & Laddoo Counters",
+      "4000+ Shaded Vehicle Parking",
+      "Priority Pilgrim Express Entry Gates"
+    ]
+  },
+  {
+    "id": "stadium-nandyal",
+    "name": "BNSR Rayalaseema Arena",
+    "city": "Nandyal, Andhra Pradesh",
+    "address": "Allagadda Highway, BNSR Sports District, Nandyal - 518501",
+    "capacity": 28000,
+    "established": "2024",
+    "floodlights": "Modern High-Beam Solar LED Array",
+    "pitchType": "Spin Friendly Black Clay Pitch",
+    "metroStation": "Nandyal Junction Sports Shuttle Service",
+    "image": "/images/stadiums/stadium-night-arena.jpg",
+    "features": [
+      "Close Proximity Boundary Seats for Maximum Action",
+      "High Energy Youth & Student Cheering Bay",
+      "Dedicated Female Security Marshals & Information Kiosk",
+      "Local Rayalaseema Delicacy Food Stalls",
+      "Fast Dynamic UPI Turnstile Pass Entry"
+    ]
+  },
+  {
+    "id": "stadium-kurnool",
+    "name": "BNSR Tungabhadra Stadium",
+    "city": "Kurnool, Andhra Pradesh",
+    "address": "Tungabhadra Riverfront, Bellary Road, Kurnool - 518003",
+    "capacity": 36000,
+    "established": "2022",
+    "floodlights": "Riverfront Lumina Smart Towers",
+    "pitchType": "Balanced Pitch favoring Strokeplay & Reverse Swing",
+    "metroStation": "Kurnool City Central Terminal & Riverfront Skywalk",
+    "image": "/images/stadiums/stadium-pavilion-classic.jpg",
+    "features": [
+      "Historic Konda Reddy Buruju Line of Sight",
+      "Riverfront Breeze Facing North Stand",
+      "Air-Conditioned VIP Pavilion with Hospitality",
+      "Special Female Safety Helpdesk & Stroller Storage",
+      "Dedicated Metro Feeder Bus Service"
+    ]
+  },
+  {
+    "id": "stadium-jammalamadugu",
+    "name": "BNSR Gandikota Grand Arena",
+    "city": "Jammalamadugu, Andhra Pradesh",
+    "address": "Gandikota Grand Canyon Road, Sports Enclave, Jammalamadugu - 516434",
+    "capacity": 25000,
+    "established": "2024",
+    "floodlights": "Grand Canyon High-Intensity LED System",
+    "pitchType": "Fiery Red Soil with Extra Pace and Bounce",
+    "metroStation": "Gandikota Tourism & Sports Express Hub",
+    "image": "/images/stadiums/stadium-hills-view.jpg",
+    "features": [
+      "Spectacular Gandikota Canyon Breeze Sightline",
+      "Pristine Red Soil Pitch Engineered for 150 km/h Fast Bowling",
+      "Dedicated Women & Family Safe Zone",
+      "Modern Automated QR Turnstile Smart Gates",
+      "Eco-Friendly Solar Powered Arena Architecture"
+    ]
+  }
+]

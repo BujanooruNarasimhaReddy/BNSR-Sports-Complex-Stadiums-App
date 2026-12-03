@@ -1,0 +1,66 @@
+[
+  {
+    "id": "addon-popcorn-combo",
+    "category": "Food & Beverage",
+    "name": "BNSR Stadium Jumbo Caramel Popcorn + 2 Cold Drinks",
+    "price": 380,
+    "image": "🍿",
+    "description": "Crispy theatre-style buttery popcorn tub + 2 chilled Pepsi/Sprite cans (300ml)."
+  },
+  {
+    "id": "addon-biryani-box",
+    "category": "Food & Beverage",
+    "name": "Stadium Dum Biryani Box with Raita & Gulab Jamun",
+    "price": 320,
+    "image": "🍛",
+    "description": "Aromatic hot Dum Biryani prepared fresh in stadium food courts with raita and sweet."
+  },
+  {
+    "id": "addon-samosa-chai",
+    "category": "Food & Beverage",
+    "name": "Crispy Samosa Duo + Elaichi Chai Flask",
+    "price": 180,
+    "image": "🥟",
+    "description": "Two golden spiced potato samosas with tangy chutney & hot cutting tea."
+  },
+  {
+    "id": "addon-jersey-combo",
+    "category": "Merchandise",
+    "name": "Official Team Fan Jersey + Embroidered Cap",
+    "price": 999,
+    "image": "👕",
+    "description": "Breathable dry-fit BNSR edition match jersey with team crest and matching curved cap."
+  },
+  {
+    "id": "addon-cheering-kit",
+    "category": "Merchandise",
+    "name": "Cheering Fan Kit (Team Flag + Whistle + LED Foam Stick)",
+    "price": 199,
+    "image": "🚩",
+    "description": "Get stadium ready with high quality fabric flag, loud whistle and flashing LED glow bat."
+  },
+  {
+    "id": "addon-vip-car-parking",
+    "category": "Parking & Travel",
+    "name": "VIP Covered 4-Wheeler Parking (Gate 3 Entry)",
+    "price": 250,
+    "image": "🚗",
+    "description": "Reserved shaded parking spot with fast automated number plate scanner entry."
+  },
+  {
+    "id": "addon-bike-parking",
+    "category": "Parking & Travel",
+    "name": "Two-Wheeler Priority Parking (Gate 7)",
+    "price": 70,
+    "image": "🛵",
+    "description": "Covered 2-wheeler dedicated bay with CCTV surveillance and security marshal."
+  },
+  {
+    "id": "addon-audio-headset",
+    "category": "Special Experience",
+    "name": "Live Match Commentary Radio Headset",
+    "price": 299,
+    "image": "🎧",
+    "description": "Ultra-low latency FM receiver tuning in directly to expert TV and radio commentators in English & Hindi."
+  }
+]
